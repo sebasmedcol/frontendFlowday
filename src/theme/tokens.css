@@ -1,0 +1,30 @@
+/* tokens.css — Legacy aliases kept for backwards compat with any remaining
+   component that still references --fd-* variables.  New components use
+   Tailwind classes directly. */
+
+.app,
+:root {
+  /* Map old fd-tokens → new tokens so old selectors don't break */
+  --fd-background: var(--background);
+  --fd-surface-lowest: var(--card);
+  --fd-surface-low: var(--input);
+  --fd-surface-container: var(--muted);
+  --fd-surface-container-high: var(--muted);
+  --fd-surface-variant: var(--border);
+  --fd-on-background: var(--foreground);
+  --fd-on-surface: var(--card-foreground);
+  --fd-on-surface-variant: var(--muted-foreground);
+  --fd-primary: var(--primary);
+  --fd-primary-container: var(--primary-light);
+  --fd-on-primary: var(--primary-foreground);
+  --fd-secondary: var(--secondary);
+  --fd-tertiary: var(--tertiary);
+  --fd-outline: var(--muted-foreground);
+  --fd-outline-variant: var(--border);
+  --fd-error: #ba1a1a;
+  --fd-shadow-card: var(--shadow-card);
+  --fd-radius-sm: var(--radius-sm);
+  --fd-radius-md: var(--radius-md);
+  --fd-radius-lg: var(--radius-lg);
+  --fd-radius-xl: var(--radius-xl);
+}
